@@ -1,5 +1,7 @@
 # Modelado-VCO-ADC-para-anillo-medidor-de-Resistencia-Piel (GSR)
 
+**(Estado del proyecto: En desarrollo. Actualmente, este repositorio recoge la descripción técnica del trabajo y la metodología empleada)**.
+
 Modelado MATLAB/SIMULINK (En ejecución) para aplicaciones de protección de violencia a mujeres (UC3M4Safety) El trabajo consiste en el modelado, experimentación y validación del funcionamiento de un circuito electrónico desarrollado previamente como parte de una investigación. El circuito fue diseñado para dos tecnologías de fabricación diferentes:
 - Tecnología flexible: probada previamente por el equipo sin obtener los resultados esperados.
 - Tecnología TSMC de 65 nm: modelado y validación experimental actualmente en desarrollo como parte de mi TFG.
